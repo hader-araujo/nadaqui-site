@@ -1,0 +1,72 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #17122b);
+  --ink: light-dark(#1d1638, #f5f1ff);
+  --soft: light-dark(#554d70, #c2bad9);
+  --line: light-dark(#ddd8ea, #3a3258);
+  --sun: #ffc83d;
+  --deep: #1d1638;
+  --link: light-dark(#a82a4b, #ff9db2);
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  overflow-x: clip;
+}
+a { color: var(--link); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+h1, h2 { line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; }
+h1 { font-size: clamp(34px, 5vw, 56px); font-weight: 800; margin: 0 0 18px; }
+h2 { font-size: clamp(24px, 3vw, 34px); font-weight: 750; margin: 0 0 12px; }
+p { margin: 0 0 16px; max-width: 65ch; }
+
+.band { padding: clamp(36px, 6vw, 84px) max(5vw, 20px); }
+.in { max-width: 1120px; margin-inline: auto; }
+
+/* Topo e abertura */
+.sun { background: var(--sun); color: var(--deep); }
+.sun a { color: var(--deep); }
+.top { padding: 18px max(5vw, 20px); }
+.top .in { display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: center; justify-content: space-between; }
+.brand { font-weight: 750; text-decoration: none; }
+.top nav { display: flex; gap: 22px; }
+.top nav a { padding: 10px 0; }
+.hero { padding-top: clamp(12px, 3vw, 40px); padding-bottom: 0; overflow: hidden; }
+.hero .in { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: end; }
+.hero .txt { align-self: center; padding-bottom: clamp(36px, 6vw, 84px); }
+.hero p { font-size: 19px; }
+.hero svg { display: block; width: 100%; max-width: 440px; margin-inline: auto; }
+.btn {
+  display: inline-block; margin-top: 8px; padding: 13px 24px; border-radius: 12px;
+  background: var(--deep); font-weight: 650; text-decoration: none;
+}
+.sun .btn { color: #fff; }
+
+/* Conteudo */
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 72px); }
+.two p, .lead { color: var(--soft); }
+.contact { border-top: 1px solid var(--line); }
+.mail { font-size: clamp(20px, 3vw, 30px); font-weight: 700; overflow-wrap: anywhere; }
+
+/* Texto corrido (privacidade) */
+.doc h1 { font-size: clamp(32px, 4vw, 46px); }
+.doc h2 { font-size: 23px; margin-top: 36px; }
+.doc li { margin-bottom: 8px; max-width: 65ch; }
+
+/* Rodape */
+footer { background: var(--deep); color: #f5f1ff; font-size: 15px; }
+footer.band { padding-block: 36px; }
+footer .in { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; }
+footer p { margin: 0; }
+footer a { color: var(--sun); }
+
+@media (max-width: 720px) {
+  .hero .in, .two { grid-template-columns: minmax(0, 1fr); }
+  .hero .txt { padding-bottom: 0; }
+  .hero svg { max-width: 320px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
