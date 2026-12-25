@@ -10,7 +10,7 @@
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="defesa">
 
 <header class="top">
   <div class="in">
@@ -20,15 +20,47 @@
 </header>
 
 <main>
-  <section class="sobre in">
-    <h1>Constelação: Defesa Espacial</h1>
-    <div>
+  <section class="abre">
+    <div class="texto">
+      <h1>Constelação: Defesa Espacial</h1>
       <p class="promessa">Monte torres nas estrelas, ligue constelações e proteja o farol das naves.</p>
-      <p class="status"><strong>Em breve.</strong></p>
-      <p><a href="/#jogos">Ver todos os jogos</a></p>
-      <p><a href="mailto:contato@nadaqui.com.br?subject=Constela%C3%A7%C3%A3o%3A%20Defesa%20Espacial">Escrever sobre o jogo</a></p>
+      <a class="btn" href="#telas">Ver as telas do jogo</a>
+      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data.</p>
+    </div>
+    <div class="palco">
+      <figure class="tela"><img src="/media/defesa-espacial/meio.webp" alt="Torres ligadas por constelações atacando uma fila de naves" width="360" height="741" fetchpriority="high"></figure>
+      <p class="legenda">Captura de uma versão de demonstração, no emulador. Os botões DEMO não existem na versão final.</p>
     </div>
   </section>
+
+  <section class="passos in" id="como">
+    <h2>Como jogar</h2>
+    <ol>
+      <li>Toque numa estrela e escolha a torre.</li>
+      <li>Chame a onda e use a energia ganha para melhorar.</li>
+      <li>Ligue torres diferentes e deixe o farol aceso.</li>
+    </ol>
+  </section>
+
+  <section class="telas in" id="telas">
+    <h2>Mais telas</h2>
+    <div class="grade">
+      <figure class="tela"><img src="/media/defesa-espacial/torres.webp" alt="Escolha entre as torres Pulsar, Cometa, Nebulosa e Lança" width="360" height="741" loading="lazy"><figcaption class="legenda">As quatro torres.</figcaption></figure>
+      <figure class="tela"><img src="/media/defesa-espacial/onda.webp" alt="Primeira onda de naves na rota" width="360" height="741" loading="lazy"><figcaption class="legenda">Uma onda chegando.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="ficha in">
+    <h2>Antes de saber mais</h2>
+    <dl>
+      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
+      <div><dt>Idade prevista</dt><dd>Adultos. A classificação oficial ainda não foi emitida.</dd></div>
+      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
+      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Constela%C3%A7%C3%A3o%3A%20Defesa%20Espacial">contato@nadaqui.com.br</a></dd></div>
+    </dl>
+  </section>
+
+  <a class="proximo cartas" href="/jogos/roguelike-cartas/"><span class="in"><span>Próximo jogo</span><span class="nome">Cartas da Masmorra</span></span></a>
 </main>
 
 <footer class="band">

@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tiro Arena: Robôs de Sucata | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Desmonte robôs de sucata em ondas e turbine a Rebite com as peças deles. Em breve.">
+<meta name="description" content="Desmonte robôs de sucata e use as peças deles para turbinar a Rebite. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/jogos/tiro-arena/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="tiro">
 
 <header class="top">
   <div class="in">
@@ -20,15 +20,58 @@
 </header>
 
 <main>
-  <section class="sobre in">
-    <h1>Tiro Arena: Robôs de Sucata</h1>
-    <div>
-      <p class="promessa">Desmonte robôs de sucata em ondas e turbine a Rebite com as peças deles.</p>
-      <p class="status"><strong>Em breve.</strong></p>
-      <p><a href="/#jogos">Ver todos os jogos</a></p>
-      <p><a href="mailto:contato@nadaqui.com.br?subject=Tiro%20Arena%3A%20Rob%C3%B4s%20de%20Sucata">Escrever sobre o jogo</a></p>
+  <section class="abre">
+    <div class="texto">
+      <h1>Tiro Arena: Robôs de Sucata</h1>
+      <p class="promessa">Desmonte robôs de sucata e use as peças deles para turbinar a Rebite.</p>
+      <a class="btn" href="#video">Ver o jogo em movimento</a>
+      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data.</p>
+    </div>
+    <div class="palco">
+      <figure class="tela"><img src="/media/tiro-arena/chefao.webp" alt="A Rebite enfrenta o chefão Compactador na onda 5" width="720" height="1600" fetchpriority="high"></figure>
+      <p class="legenda">Captura de uma versão de demonstração, no emulador, sem som. O botão DEMO não existe na versão final.</p>
     </div>
   </section>
+
+  <section class="passos in" id="como">
+    <h2>Como jogar</h2>
+    <ol>
+      <li>Arraste o dedo para andar. A Rebite atira sozinha.</li>
+      <li>Use o Impulso para escapar e passe perto das peças para juntá-las.</li>
+      <li>Limpe a onda e escolha uma melhoria na Oficina.</li>
+    </ol>
+  </section>
+
+  <section class="video" id="video">
+    <div class="in">
+      <div>
+        <h2>O jogo em movimento</h2>
+        <p class="legenda">O chefão Compactador e o começo da onda 6, gravados na demonstração com jogo automático. Sem som.</p>
+      </div>
+      <figure class="tela"><video controls muted playsinline preload="none" width="540" height="1200" poster="/media/tiro-arena/poster.jpg" aria-label="Vídeo do jogo Tiro Arena: Robôs de Sucata"><source src="/media/tiro-arena/video.mp4" type="video/mp4"></video></figure>
+    </div>
+  </section>
+
+  <section class="telas in" id="telas">
+    <h2>Mais telas</h2>
+    <div class="grade">
+      <figure class="tela"><img src="/media/tiro-arena/combate.webp" alt="Combate na onda 4 contra vários robôs" width="720" height="1600" loading="lazy"><figcaption class="legenda">Onda 4.</figcaption></figure>
+      <figure class="tela"><img src="/media/tiro-arena/oficina.webp" alt="Oficina com três melhorias para escolher" width="720" height="1600" loading="lazy"><figcaption class="legenda">A Oficina.</figcaption></figure>
+      <figure class="tela"><img src="/media/tiro-arena/zangao.webp" alt="Onda 6, com o robô Zangão" width="720" height="1600" loading="lazy"><figcaption class="legenda">Onda 6, com o Zangão.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="ficha in">
+    <h2>Antes de saber mais</h2>
+    <dl>
+      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
+      <div><dt>Idade prevista</dt><dd>Adultos. A classificação oficial ainda não foi emitida.</dd></div>
+      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
+      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Tiro%20Arena%3A%20Rob%C3%B4s%20de%20Sucata">contato@nadaqui.com.br</a></dd></div>
+    </dl>
+  </section>
+
+  <a class="proximo defesa" href="/jogos/defesa-espacial/"><span class="in"><span>Próximo jogo</span><span class="nome">Constelação: Defesa Espacial</span></span></a>
 </main>
 
 <footer class="band">

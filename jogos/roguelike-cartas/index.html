@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cartas da Masmorra | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Monte seu baralho e desça os 12 andares. Em breve.">
+<meta name="description" content="Monte seu baralho e desça a masmorra vendo o que cada inimigo vai fazer. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/jogos/roguelike-cartas/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="cartas">
 
 <header class="top">
   <div class="in">
@@ -20,15 +20,39 @@
 </header>
 
 <main>
-  <section class="sobre in">
-    <h1>Cartas da Masmorra</h1>
-    <div>
-      <p class="promessa">Monte seu baralho e desça os 12 andares.</p>
-      <p class="status"><strong>Em breve.</strong></p>
-      <p><a href="/#jogos">Ver todos os jogos</a></p>
-      <p><a href="mailto:contato@nadaqui.com.br?subject=Cartas%20da%20Masmorra">Escrever sobre o jogo</a></p>
+  <section class="abre">
+    <div class="texto">
+      <h1>Cartas da Masmorra</h1>
+      <p class="promessa">Monte seu baralho e desça a masmorra vendo o que cada inimigo vai fazer.</p>
+      <a class="btn" href="mailto:contato@nadaqui.com.br?subject=Cartas%20da%20Masmorra">Escrever sobre o jogo</a>
+      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data.</p>
+    </div>
+    <div class="palco">
+      <figure class="tela"><img src="/media/roguelike-cartas/icone.webp" alt="Ícone do Cartas da Masmorra" width="512" height="512" fetchpriority="high"></figure>
+      <p class="legenda">Este é o ícone. Capturas e vídeo do jogo ainda não foram feitos.</p>
     </div>
   </section>
+
+  <section class="passos in" id="como">
+    <h2>Como jogar</h2>
+    <ol>
+      <li>A cada turno, use as cartas para atacar, defender ou fazer magia.</li>
+      <li>Veja o que o inimigo vai fazer antes de jogar.</li>
+      <li>Venceu? Escolha uma carta nova e desça mais um andar.</li>
+    </ol>
+  </section>
+
+  <section class="ficha in">
+    <h2>Antes de saber mais</h2>
+    <dl>
+      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
+      <div><dt>Idade prevista</dt><dd>Adultos. A classificação oficial ainda não foi emitida.</dd></div>
+      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
+      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Cartas%20da%20Masmorra">contato@nadaqui.com.br</a></dd></div>
+    </dl>
+  </section>
+
+  <a class="proximo rasante" href="/jogos/corrida-rua/"><span class="in"><span>Próximo jogo</span><span class="nome">Rasante: Corrida de Rua</span></span></a>
 </main>
 
 <footer class="band">
