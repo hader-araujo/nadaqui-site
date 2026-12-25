@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cafeteria de Pedidos | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Monte cada café camada por camada, na ordem que o cliente pediu. Em breve.">
+<meta name="description" content="Cada café tem a sua ordem. Atenda no seu ritmo: o cliente pede, você monta o copo e entrega. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/jogos/cafeteria-pedidos/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body class="cafe">
 
@@ -20,58 +20,27 @@
 </header>
 
 <main>
-  <section class="abre">
+<section class="abre lado inverso">
+  <div class="in">
     <div class="texto">
-      <h1>Cafeteria de Pedidos</h1>
-      <p class="promessa">Monte cada café camada por camada, na ordem que o cliente pediu.</p>
+      <p class="selo">Em breve no Android</p>
+      <h1><span>Cafeteria de Pedidos</span> Cada café tem a sua ordem.</h1>
+      <p class="promessa">Atenda no seu ritmo: o cliente pede, você monta o copo e entrega.</p>
       <a class="btn" href="#video">Ver o jogo em movimento</a>
-      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data.</p>
     </div>
-    <div class="palco">
-      <figure class="tela"><img src="/media/cafeteria-pedidos/montando.webp" alt="Balcão da cafeteria: o Urso Nino, a receita do Especial da casa e o copo sendo montado" width="800" height="1339" fetchpriority="high"></figure>
-      <p class="legenda">Captura de uma versão de teste, no emulador. O visual pode mudar.</p>
-    </div>
-  </section>
-
-  <section class="passos in" id="como">
-    <h2>Como jogar</h2>
-    <ol>
-      <li>Veja o pedido, lendo de baixo para cima.</li>
-      <li>Arraste ou toque os ingredientes até o copo.</li>
-      <li>Toque em Entregar e receba as moedas do jogo e a gorjeta.</li>
-    </ol>
-  </section>
-
-  <section class="video" id="video">
-    <div class="in">
-      <div>
-        <h2>O jogo em movimento</h2>
-        <p class="legenda">Três clientes seguidos. Versão de teste, sem som.</p>
-      </div>
-      <figure class="tela"><video controls muted playsinline preload="none" width="540" height="904" poster="/media/cafeteria-pedidos/poster.jpg" aria-label="Vídeo do jogo Cafeteria de Pedidos"><source src="/media/cafeteria-pedidos/video.mp4" type="video/mp4"></video></figure>
-    </div>
-  </section>
-
-  <section class="telas in" id="telas">
-    <h2>Mais telas</h2>
-    <div class="grade">
-      <figure class="tela"><img src="/media/cafeteria-pedidos/entrega.webp" alt="Copo completo entregue ao Urso Nino" width="800" height="1339" loading="lazy"><figcaption class="legenda">Pedido entregue.</figcaption></figure>
-      <figure class="tela"><img src="/media/cafeteria-pedidos/resultado.webp" alt="Fim do dia 9 com moedas e gorjetas" width="800" height="1339" loading="lazy"><figcaption class="legenda">O fim do dia.</figcaption></figure>
-      <figure class="tela"><img src="/media/cafeteria-pedidos/inicio.webp" alt="Tela inicial com a capivara ao lado de um copo" width="800" height="1339" loading="lazy"><figcaption class="legenda">A tela inicial.</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="ficha in">
-    <h2>Antes de saber mais</h2>
-    <dl>
-      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
-      <div><dt>Idade prevista</dt><dd>Adultos. A classificação oficial ainda não foi emitida.</dd></div>
-      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
-      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Cafeteria%20de%20Pedidos">contato@nadaqui.com.br</a></dd></div>
-    </dl>
-  </section>
-
-  <a class="proximo pao" href="/jogos/idle-clicker/"><span class="in"><span>Próximo jogo</span><span class="nome">Pão de Queijo</span></span></a>
+    <figure class="tela r60"><img src="/media/cafeteria-pedidos/montando.webp" alt="Balcão da cafeteria: o Urso Nino, a receita do Especial da casa e o copo sendo montado" width="800" height="1339" fetchpriority="high"><figcaption>Captura de uma versão de teste, no emulador. O visual pode mudar.</figcaption></figure>
+  </div>
+</section>
+<section class="passos cartoes in" id="como"><h2>Como jogar em 3 passos</h2><ol><li>Veja o pedido, lendo de baixo para cima.</li><li>Arraste ou toque os ingredientes até o copo.</li><li>Toque em Entregar e receba moedas e gorjeta do jogo.</li></ol></section>
+<section class="video" id="video"><div class="in"><h2>Veja jogando</h2><p>Três clientes seguidos. Versão de teste, sem som.</p><figure class="tela r60"><video controls muted playsinline preload="none" width="540" height="904" poster="/media/cafeteria-pedidos/poster.jpg" aria-label="Vídeo do jogo Cafeteria de Pedidos"><source src="/media/cafeteria-pedidos/video.mp4" type="video/mp4"></video></figure></div></section>
+<section class="bloco in"><h2>Camada por camada</h2>
+<div class="copo" aria-hidden="true"><span class="c0">canela</span><span class="c1">chantilly</span><span class="c2">espuma</span><span class="c3">leite</span><span class="c4">caramelo</span><span class="c5">chocolate</span><span class="c6">café</span></div>
+<p>No balcão há também baunilha, gelo e água. São 10 receitas, do expresso ao especial da casa.</p>
+<p>Alguns pedidos são “de cabeça”: a lista some e você monta de memória.</p></section>
+<section class="telas in" id="telas"><h2>Do balcão ao fim do dia</h2><div class="faixa"><figure class="tela r60"><img src="/media/cafeteria-pedidos/entrega.webp" alt="Copo completo entregue ao Urso Nino" width="800" height="1339" loading="lazy"><figcaption>Pedido entregue.</figcaption></figure><figure class="tela r60"><img src="/media/cafeteria-pedidos/resultado.webp" alt="Fim do dia 9 com moedas e gorjetas" width="800" height="1339" loading="lazy"><figcaption>O fim do dia.</figcaption></figure><figure class="tela r60"><img src="/media/cafeteria-pedidos/inicio.webp" alt="Tela inicial com a capivara ao lado de um copo" width="800" height="1339" loading="lazy"><figcaption>A tela inicial.</figcaption></figure></div></section>
+<section class="preco in" id="preco"><h2>Quanto custa</h2><div class="caixas"><div class="gratis"><h3>De graça</h3><ul><li>O jogo inteiro: dias e receitas</li><li>Temas comprados com moedas do jogo</li><li>Dica ou gorjeta em dobro por vídeo opcional</li></ul><p><strong>Anúncios:</strong> Faixa no início e no resultado do dia, e anúncio entre alguns dias, a partir do dia 4. Nunca durante um pedido.</p></div><div class="compra"><h3>Compra</h3><p>Está prevista a compra única “Sem anúncios”. Ainda não foi testada em loja e o preço não está definido.</p></div></div><p class="nota">É o que está previsto para o lançamento e ainda pode mudar.</p></section>
+<section class="ficha in"><h2>Antes de saber mais</h2><dl><div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, não há data e não há demo para baixar.</dd></div><div><dt>Público previsto</dt><dd>Adultos.</dd></div><div><dt>Classificação prevista</dt><dd>Livre. É uma previsão nossa; a oficial ainda não foi emitida.</dd></div><div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Cafeteria%20de%20Pedidos">contato@nadaqui.com.br</a></dd></div></dl></section>
+<a class="proximo pao" href="/jogos/idle-clicker/"><span class="in"><span>Próximo jogo</span><span class="nome">Pão de Queijo</span></span></a>
 </main>
 
 <footer class="band">
