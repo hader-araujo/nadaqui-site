@@ -79,3 +79,8 @@ footer a { color: var(--sun); }
 .tag { display: inline-block; font-size: 13px; padding: 3px 10px; border-radius: 999px; background: var(--sun); color: var(--deep); font-weight: 650; }
 .game-page .media { border: 2px dashed var(--line); border-radius: 16px; padding: 40px 20px; text-align: center; color: var(--soft); margin: 24px 0; }
 .game-page ol li { margin-bottom: 8px; max-width: 65ch; }
+
+/* Miniatura quadrada dos jogos e area de download */
+.thumb { aspect-ratio: 1 / 1; border-radius: 14px; margin-bottom: 14px; display: grid; place-items: center; background: linear-gradient(160deg, #4a3a9c, #f27a8a); color: #fff; font-weight: 800; font-size: 22px; text-align: center; padding: 12px; }
+.download { border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-top: 8px; }
+.download p { margin-bottom: 8px; }
