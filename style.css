@@ -116,15 +116,16 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .so-texto { border-top: 2px solid var(--fio); display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 2rem; align-items: start; }
 .so-texto img { border-radius: 22px; }
 
-.fila { border-top: 2px solid var(--fio); padding-block: 3rem 4rem; }
-.fila h2 { font-size: clamp(2rem, 4vw, 3rem); }
-.fila dl { margin: 1.5rem 0 0; }
-.fila div { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: .25rem 2rem; border-top: 1px solid var(--fio); padding-block: 1rem; }
-.fila dt { font-weight: 800; font-stretch: 78%; font-size: 1.7rem; line-height: 1.05; }
-.fila dd { margin: 0; max-width: 56ch; }
+.lista { list-style: none; margin: 1.5rem 0 1rem; padding: 0; }
+.lista li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) auto; gap: .25rem 2rem; align-items: baseline; border-top: 1px solid var(--fio); padding-block: 1rem; }
+.indice .lista p { margin: 0; max-width: 56ch; }
+.lista h3 a { display: inline-block; padding-block: .2rem; }
+.lista span { font-size: .9rem; font-weight: 700; white-space: nowrap; }
 
 /* sobre e contato */
 .sobre { border-top: 2px solid var(--fio); padding-block: clamp(3rem, 7vw, 5rem); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.5rem 3rem; }
+.sobre h1 { font-size: clamp(2.8rem, 6vw, 5rem); }
+main > .sobre:first-child { border-top: 0; }
 .sobre h2 { font-size: clamp(2.2rem, 4.5vw, 3.5rem); }
 .sobre div { max-width: 56ch; }
 .mail { font-size: clamp(1.45rem, 4vw, 2.6rem); font-weight: 800; font-stretch: 78%; overflow-wrap: anywhere; }
@@ -179,7 +180,7 @@ footer .in { padding-block: 1.75rem 2.25rem; }
   .video.deitado .tela { width: 100%; }
   .so-texto { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .so-texto img { width: 96px; }
-  .fila div { grid-template-columns: minmax(0, 1fr); }
+  .lista li { grid-template-columns: minmax(0, 1fr); }
   .telas .grade { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .telas figure:nth-child(2) { margin-top: 2rem; }
   .telas figure:nth-child(3) { grid-column: 1 / -1; width: calc(50% - .5rem); }
