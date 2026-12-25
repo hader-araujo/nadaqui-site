@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Torre de Equilíbrio | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Empilhe blocos de pesos diferentes sem deixar a torre cair. Em breve.">
+<meta name="description" content="Quantos andares a sua torre aguenta? Arraste, solte e veja se fica de pé. Quando o equilíbrio está por um triz, os blocos fazem cara de susto. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/jogos/torre-equilibrio/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body class="torre">
 
@@ -20,58 +20,31 @@
 </header>
 
 <main>
-  <section class="abre">
+<section class="abre centro">
+  <div class="in">
     <div class="texto">
-      <h1>Torre de Equilíbrio</h1>
-      <p class="promessa">Empilhe blocos de pesos diferentes sem deixar a torre cair.</p>
+      <p class="selo">Em breve no Android</p>
+      <h1><span>Torre de Equilíbrio</span> Quantos andares a sua torre aguenta?</h1>
+      <p class="promessa">Arraste, solte e veja se fica de pé. Quando o equilíbrio está por um triz, os blocos fazem cara de susto.</p>
       <a class="btn" href="#video">Ver o jogo em movimento</a>
-      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data.</p>
     </div>
-    <div class="palco">
-      <figure class="tela"><img src="/media/torre-equilibrio/jogo.webp" alt="Torre de blocos coloridos com olhos, o aviso Perfeito e o passarinho ao lado" width="800" height="1647" fetchpriority="high"></figure>
-      <p class="legenda">Captura de uma versão de teste, no emulador. O visual pode mudar.</p>
-    </div>
-  </section>
-
-  <section class="passos in" id="como">
-    <h2>Como jogar</h2>
-    <ol>
-      <li>Arraste o dedo para mover o bloco.</li>
-      <li>Solte para largar.</li>
-      <li>Equilibre o peso e suba o máximo que conseguir.</li>
-    </ol>
-  </section>
-
-  <section class="video" id="video">
-    <div class="in">
-      <div>
-        <h2>O jogo em movimento</h2>
-        <p class="legenda">Uma partida, do primeiro bloco à queda. Versão de teste, sem som.</p>
-      </div>
-      <figure class="tela"><video controls muted playsinline preload="none" width="540" height="1110" poster="/media/torre-equilibrio/poster.jpg" aria-label="Vídeo do jogo Torre de Equilíbrio"><source src="/media/torre-equilibrio/video.mp4" type="video/mp4"></video></figure>
-    </div>
-  </section>
-
-  <section class="telas in" id="telas">
-    <h2>Mais telas</h2>
-    <div class="grade">
-      <figure class="tela"><img src="/media/torre-equilibrio/entardecer.webp" alt="Torre no céu do entardecer" width="800" height="1647" loading="lazy"><figcaption class="legenda">Subindo, o céu muda.</figcaption></figure>
-      <figure class="tela"><img src="/media/torre-equilibrio/noite.webp" alt="Torre no céu da noite, com estrelas" width="800" height="1647" loading="lazy"><figcaption class="legenda">A noite.</figcaption></figure>
-      <figure class="tela"><img src="/media/torre-equilibrio/resultado.webp" alt="Resultado com recorde de 23 andares" width="800" height="1647" loading="lazy"><figcaption class="legenda">Depois da queda.</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="ficha in">
-    <h2>Antes de saber mais</h2>
-    <dl>
-      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
-      <div><dt>Idade prevista</dt><dd>13 anos ou mais. A classificação oficial ainda não foi emitida.</dd></div>
-      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
-      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Torre%20de%20Equil%C3%ADbrio">contato@nadaqui.com.br</a></dd></div>
-    </dl>
-  </section>
-
-  <a class="proximo tiro" href="/jogos/tiro-arena/"><span class="in"><span>Próximo jogo</span><span class="nome">Tiro Arena: Robôs de Sucata</span></span></a>
+    <figure class="tela r49"><img src="/media/torre-equilibrio/jogo.webp" alt="Torre de blocos coloridos com olhos, o aviso Perfeito e o passarinho ao lado" width="800" height="1647" fetchpriority="high"><figcaption>Captura de uma versão de teste, no emulador. O visual pode mudar.</figcaption></figure>
+  </div>
+</section>
+<section class="video" id="video"><div class="in"><h2>Veja jogando</h2><p>Uma partida, do primeiro bloco à queda. Versão de teste, sem som.</p><figure class="tela r49"><video controls muted playsinline preload="none" width="540" height="1110" poster="/media/torre-equilibrio/poster.jpg" aria-label="Vídeo do jogo Torre de Equilíbrio"><source src="/media/torre-equilibrio/video.mp4" type="video/mp4"></video></figure></div></section>
+<section class="passos numeros in" id="como"><h2>Como jogar em 3 passos</h2><ol><li>Arraste o dedo para mover o bloco.</li><li>Solte para largar.</li><li>Equilibre o peso e suba o máximo que conseguir.</li></ol></section>
+<section class="bloco in"><h2>Cada bloco pesa de um jeito</h2>
+<ul class="pilha">
+<li class="pedra"><strong>Pedra</strong> vira tudo se ficar na beirada</li>
+<li class="madeira"><strong>Madeira</strong> firme</li>
+<li class="palha"><strong>Palha</strong> leve</li>
+<li class="laje"><strong>Laje larga</strong> um respiro de vez em quando</li>
+</ul>
+<p>Subindo, o céu muda: Manhã, Entardecer, Noite e Espaço. O passarinho Prumo acompanha cada andar.</p></section>
+<section class="telas in" id="telas"><h2>Suba até o céu mudar</h2><div class="faixa"><figure class="tela r49"><img src="/media/torre-equilibrio/entardecer.webp" alt="Torre no céu do entardecer" width="800" height="1647" loading="lazy"><figcaption>Entardecer.</figcaption></figure><figure class="tela r49"><img src="/media/torre-equilibrio/noite.webp" alt="Torre no céu da noite, com estrelas" width="800" height="1647" loading="lazy"><figcaption>Noite.</figcaption></figure><figure class="tela r49"><img src="/media/torre-equilibrio/resultado.webp" alt="Resultado com recorde de 23 andares" width="800" height="1647" loading="lazy"><figcaption>Depois da queda.</figcaption></figure></div></section>
+<section class="preco in" id="preco"><h2>Quanto custa</h2><div class="caixas"><div class="gratis"><h3>De graça</h3><ul><li>O jogo inteiro, com todos os céus</li><li>O recorde e a ajuda com guia</li><li>Continuar depois da queda uma vez, por vídeo opcional</li></ul><p><strong>Anúncios:</strong> Faixa no menu e no resultado, e tela cheia de vez em quando entre partidas.</p></div><div class="compra"><h3>Compra</h3><p>Está prevista a compra única “Sem anúncios”, sem assinatura. Ainda não pode ser feita e o preço não está definido.</p></div></div><p class="nota">É o que está previsto para o lançamento e ainda pode mudar.</p></section>
+<section class="ficha in"><h2>Antes de saber mais</h2><dl><div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, não há data e não há demo para baixar.</dd></div><div><dt>Público previsto</dt><dd>13 anos ou mais.</dd></div><div><dt>Classificação prevista</dt><dd>Livre. É uma previsão nossa; a oficial ainda não foi emitida.</dd></div><div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Torre%20de%20Equil%C3%ADbrio">contato@nadaqui.com.br</a></dd></div></dl></section>
+<a class="proximo tiro" href="/jogos/tiro-arena/"><span class="in"><span>Próximo jogo</span><span class="nome">Tiro Arena: Robôs de Sucata</span></span></a>
 </main>
 
 <footer class="band">

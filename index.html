@@ -8,142 +8,73 @@
 <link rel="canonical" href="https://nadaqui.com.br/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body>
 
 <header class="top">
   <div class="in">
     <a class="brand" href="/">Hader Desenvolvimento de Sistemas</a>
-    <nav aria-label="Principal"><a href="#jogos">Jogos</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><a href="/privacidade.html">Privacidade</a></nav>
+    <nav aria-label="Principal"><a href="#jogos">Jogos</a><a href="#contato">Contato</a><a href="/privacidade.html">Privacidade</a></nav>
   </div>
 </header>
 
 <main>
-  <section class="abre inicio">
-    <div class="texto">
-      <h1>Jogos em português para o seu intervalo.</h1>
-      <p class="promessa">Perguntas, palavras, corrida e outros desafios para jogar no celular Android.</p>
-      <a class="btn" href="#jogos">Ver os jogos</a>
-      <p class="status"><strong>Em breve.</strong> Nenhum foi lançado ainda e não há data.</p>
-    </div>
-    <div class="palco">
-      <div class="trio">
-        <a href="/jogos/quiz-cultura-geral/" class="tela"><img src="/media/quiz-cultura-geral/pergunta.webp" alt="Pergunta do Quiz do Brasil: o tucano Bicudo, a pergunta sobre o autor de Dom Casmurro e quatro alternativas" width="900" height="1853"><span>Quiz do Brasil</span></a>
-        <a href="/jogos/idle-clicker/" class="tela"><img src="/media/idle-clicker/jogando.webp" alt="Pão de Queijo: Pão de queijo sorridente, contador de moedas, etapa Fábrica do bairro e botão Melhorias" width="800" height="1647"><span>Pão de Queijo</span></a>
-        <a href="/jogos/cafeteria-pedidos/" class="tela"><img src="/media/cafeteria-pedidos/montando.webp" alt="Cafeteria de Pedidos: Balcão da cafeteria: o Urso Nino, a receita do Especial da casa e o copo sendo montado" width="800" height="1339"><span>Cafeteria de Pedidos</span></a>
-      </div>
-      <p class="legenda">Telas reais de versões de teste. O visual pode mudar.</p>
-    </div>
+  <section class="vitrine in" id="jogos">
+    <h1>Jogos em português</h1>
+    <p>Para Android. Em breve.</p>
+    <ul class="cards">
+      <li><a class="card quiz" href="/jogos/quiz-cultura-geral/">
+        <img src="/media/quiz-cultura-geral/quadrado.webp" alt="" width="240" height="240">
+        <span><strong>Quiz do Brasil</strong><span class="linha">Perguntas sobre o Brasil.</span></span>
+      </a></li>
+      <li><a class="card caca" href="/jogos/caca-palavras/">
+        <img src="/media/caca-palavras/quadrado.webp" alt="" width="240" height="240">
+        <span><strong>Caça-palavras</strong><span class="linha">Ache palavras sem pressa.</span></span>
+      </a></li>
+      <li><a class="card logica" href="/jogos/puzzle-logica/">
+        <img src="/media/puzzle-logica/quadrado.webp" alt="" width="240" height="240">
+        <span><strong>Puzzle de Lógica</strong><span class="linha">Desenhe usando os números.</span></span>
+      </a></li>
+      <li><a class="card cartas" href="/jogos/roguelike-cartas/">
+        <img src="/media/roguelike-cartas/quadrado.webp" alt="" width="240" height="240">
+        <span><strong>Cartas da Masmorra</strong><span class="linha">Cartas contra monstros.</span></span>
+      </a></li>
+      <li><a class="card capi" href="/jogos/runner-arcade/">
+        <img src="/media/runner-arcade/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Capivara Corre</strong><span class="linha">Pule e agache pelo Brasil.</span></span>
+      </a></li>
+      <li><a class="card torre" href="/jogos/torre-equilibrio/">
+        <img src="/media/torre-equilibrio/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Torre de Equilíbrio</strong><span class="linha">Empilhe sem deixar cair.</span></span>
+      </a></li>
+      <li><a class="card tiro" href="/jogos/tiro-arena/">
+        <img src="/media/tiro-arena/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Tiro Arena: Robôs de Sucata</strong><span class="linha">Desmonte robôs de sucata.</span></span>
+      </a></li>
+      <li><a class="card rasante" href="/jogos/corrida-rua/">
+        <img src="/media/corrida-rua/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Rasante: Corrida de Rua</strong><span class="linha">Passe raspando no trânsito.</span></span>
+      </a></li>
+      <li><a class="card cafe" href="/jogos/cafeteria-pedidos/">
+        <img src="/media/cafeteria-pedidos/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Cafeteria de Pedidos</strong><span class="linha">Monte cafés na ordem certa.</span></span>
+      </a></li>
+      <li><a class="card pao" href="/jogos/idle-clicker/">
+        <img src="/media/idle-clicker/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Pão de Queijo</strong><span class="linha">Toque e monte sua fábrica.</span></span>
+      </a></li>
+      <li><a class="card defesa" href="/jogos/defesa-espacial/">
+        <img src="/media/defesa-espacial/quadrado.webp" alt="" width="240" height="240" loading="lazy">
+        <span><strong>Constelação: Defesa Espacial</strong><span class="linha">Torres nas estrelas.</span></span>
+      </a></li>
+    </ul>
   </section>
 
-  <div class="catalogo in" id="jogos">
-    <section class="grupo">
-      <div class="rotulo">
-        <h2>Para pensar</h2>
-        <p>Palavras, perguntas, lógica e cartas.</p>
-      </div>
-      <ul>
-        <li class="quiz">
-          <a href="/jogos/quiz-cultura-geral/">
-            <span class="mini"><img src="/media/quiz-cultura-geral/pergunta.webp" alt="" width="900" height="1853" loading="lazy"></span>
-            <span class="dados"><span class="nome">Quiz do Brasil</span><span class="frase">Teste o que você sabe sobre Brasil, futebol e ciência, e veja a resposta certa quando errar.</span></span>
-          </a>
-        </li>
-        <li class="caca">
-          <a href="/jogos/caca-palavras/">
-            <span class="mini"><img src="/media/caca-palavras/jogando.webp" alt="" width="800" height="1369" loading="lazy"></span>
-            <span class="dados"><span class="nome">Caça-palavras</span><span class="frase">Escolha um tema e ache as palavras sem cronômetro, arrastando o dedo sobre as letras.</span></span>
-          </a>
-        </li>
-        <li class="logica">
-          <a href="/jogos/puzzle-logica/">
-            <span class="mini"><img src="/media/puzzle-logica/partida.webp" alt="" width="800" height="1369" loading="lazy"></span>
-            <span class="dados"><span class="nome">Puzzle de Lógica</span><span class="frase">Use os números das linhas e colunas para descobrir a figura escondida.</span></span>
-          </a>
-        </li>
-        <li class="cartas">
-          <a href="/jogos/roguelike-cartas/">
-            <span class="mini icone"><img src="/media/roguelike-cartas/icone.webp" alt="" width="512" height="512" loading="lazy"></span>
-            <span class="dados"><span class="nome">Cartas da Masmorra</span><span class="frase">Monte seu baralho e desça a masmorra vendo o que cada inimigo vai fazer.</span><span class="falta">Ainda sem capturas.</span></span>
-          </a>
-        </li>
-      </ul>
-    </section>
-    <section class="grupo">
-      <div class="rotulo">
-        <h2>Para testar o reflexo</h2>
-        <p>Correr, empilhar, desviar e atirar.</p>
-      </div>
-      <ul>
-        <li class="capi">
-          <a href="/jogos/runner-arcade/">
-            <span class="mini"><img src="/media/runner-arcade/amazonia.webp" alt="" width="640" height="350" loading="lazy"></span>
-            <span class="dados"><span class="nome">Capivara Corre</span><span class="frase">Pule, agache e atravesse seis biomas do Brasil com uma capivara que não para de correr.</span></span>
-          </a>
-        </li>
-        <li class="torre">
-          <a href="/jogos/torre-equilibrio/">
-            <span class="mini"><img src="/media/torre-equilibrio/jogo.webp" alt="" width="800" height="1647" loading="lazy"></span>
-            <span class="dados"><span class="nome">Torre de Equilíbrio</span><span class="frase">Empilhe blocos de pesos diferentes sem deixar a torre cair.</span></span>
-          </a>
-        </li>
-        <li class="tiro">
-          <a href="/jogos/tiro-arena/">
-            <span class="mini"><img src="/media/tiro-arena/chefao.webp" alt="" width="720" height="1600" loading="lazy"></span>
-            <span class="dados"><span class="nome">Tiro Arena: Robôs de Sucata</span><span class="frase">Desmonte robôs de sucata e use as peças deles para turbinar a Rebite.</span></span>
-          </a>
-        </li>
-        <li class="rasante">
-          <a href="/jogos/corrida-rua/">
-            <span class="mini icone"><img src="/media/corrida-rua/icone.webp" alt="" width="512" height="512" loading="lazy"></span>
-            <span class="dados"><span class="nome">Rasante: Corrida de Rua</span><span class="frase">Passe raspando no trânsito para encher o nitro e chegar na frente.</span><span class="falta">Ainda sem capturas.</span></span>
-          </a>
-        </li>
-      </ul>
-    </section>
-    <section class="grupo">
-      <div class="rotulo">
-        <h2>Para montar e ver crescer</h2>
-        <p>Pedidos, fábrica e torres.</p>
-      </div>
-      <ul>
-        <li class="cafe">
-          <a href="/jogos/cafeteria-pedidos/">
-            <span class="mini"><img src="/media/cafeteria-pedidos/montando.webp" alt="" width="800" height="1339" loading="lazy"></span>
-            <span class="dados"><span class="nome">Cafeteria de Pedidos</span><span class="frase">Monte cada café camada por camada, na ordem que o cliente pediu.</span></span>
-          </a>
-        </li>
-        <li class="pao">
-          <a href="/jogos/idle-clicker/">
-            <span class="mini"><img src="/media/idle-clicker/jogando.webp" alt="" width="800" height="1647" loading="lazy"></span>
-            <span class="dados"><span class="nome">Pão de Queijo</span><span class="frase">Toque no pão de queijo, junte moedas e veja a sua fábrica crescer.</span></span>
-          </a>
-        </li>
-        <li class="defesa">
-          <a href="/jogos/defesa-espacial/">
-            <span class="mini"><img src="/media/defesa-espacial/meio.webp" alt="" width="360" height="741" loading="lazy"></span>
-            <span class="dados"><span class="nome">Constelação: Defesa Espacial</span><span class="frase">Monte torres nas estrelas, ligue constelações e proteja o farol das naves.</span></span>
-          </a>
-        </li>
-      </ul>
-    </section>
-  </div>
-
-  <section class="sobre in" id="sobre">
-    <h2>Quem faz</h2>
-    <div>
-      <p>Somos a Hader Desenvolvimento de Sistemas, uma empresa de tecnologia. Fazemos aplicativos e jogos para celular, do projeto à publicação e às atualizações, além de suporte técnico e outros serviços de TI.</p>
-      <p>Este site não usa cookies nem ferramentas de rastreamento. Cada aplicativo terá informações claras sobre os dados que utiliza. Leia a <a href="/privacidade.html">política de privacidade</a>.</p>
-    </div>
-  </section>
-
-  <section class="sobre in" id="contato">
+  <section class="contato in" id="contato">
     <h2>Contato</h2>
-    <div>
-      <p>Tem uma ideia, uma dúvida ou um problema com um aplicativo? Conte para a gente. Pedidos sobre seus dados também chegam por este e-mail.</p>
-      <p><a class="mail" href="mailto:contato@nadaqui.com.br">contato@nadaqui.com.br</a></p>
-    </div>
+    <p>Somos a Hader Desenvolvimento de Sistemas, empresa de tecnologia que faz aplicativos e jogos para celular.</p>
+    <p><a class="mail" href="mailto:contato@nadaqui.com.br">contato@nadaqui.com.br</a></p>
   </section>
 </main>
 

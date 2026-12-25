@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiz do Brasil | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Teste o que você sabe sobre Brasil, futebol e ciência, e veja a resposta certa quando errar. Em breve.">
+<meta name="description" content="Você sabe mesmo do Brasil? Desafios de 10 perguntas, quatro alternativas, em português. Errou, o jogo mostra a certa. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/jogos/quiz-cultura-geral/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body class="quiz">
 
@@ -20,58 +20,28 @@
 </header>
 
 <main>
-  <section class="abre">
+<section class="abre centro">
+  <div class="in">
     <div class="texto">
-      <h1>Quiz do Brasil</h1>
-      <p class="promessa">Teste o que você sabe sobre Brasil, futebol e ciência, e veja a resposta certa quando errar.</p>
+      <p class="selo">Em breve no Android</p>
+      <h1><span>Quiz do Brasil</span> Você sabe mesmo do Brasil?</h1>
+      <p class="promessa">Desafios de 10 perguntas, quatro alternativas, em português. Errou, o jogo mostra a certa.</p>
       <a class="btn" href="#video">Ver o jogo em movimento</a>
-      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data.</p>
     </div>
-    <div class="palco">
-      <figure class="tela"><img src="/media/quiz-cultura-geral/pergunta.webp" alt="Pergunta do Quiz do Brasil: o tucano Bicudo, a pergunta sobre o autor de Dom Casmurro e quatro alternativas" width="900" height="1853" fetchpriority="high"></figure>
-      <p class="legenda">Captura de uma versão de teste, no emulador. O visual pode mudar.</p>
-    </div>
-  </section>
-
-  <section class="passos in" id="como">
-    <h2>Como jogar</h2>
-    <ol>
-      <li>Toque em Jogar.</li>
-      <li>Escolha uma das quatro respostas. Se travar, peça uma dica.</li>
-      <li>No fim das 10 perguntas, veja seus acertos.</li>
-    </ol>
-  </section>
-
-  <section class="video" id="video">
-    <div class="in">
-      <div>
-        <h2>O jogo em movimento</h2>
-        <p class="legenda">Uma partida: do menu às primeiras perguntas. Versão de teste, sem som.</p>
-      </div>
-      <figure class="tela"><video controls muted playsinline preload="none" width="540" height="1110" poster="/media/quiz-cultura-geral/poster.jpg" aria-label="Vídeo do jogo Quiz do Brasil"><source src="/media/quiz-cultura-geral/video.mp4" type="video/mp4"></video></figure>
-    </div>
-  </section>
-
-  <section class="telas in" id="telas">
-    <h2>Mais telas</h2>
-    <div class="grade">
-      <figure class="tela"><img src="/media/quiz-cultura-geral/acerto.webp" alt="Resposta certa marcada em verde" width="800" height="1647" loading="lazy"><figcaption class="legenda">O acerto fica verde.</figcaption></figure>
-      <figure class="tela"><img src="/media/quiz-cultura-geral/resultado.webp" alt="Resultado com 9 de 10 acertos e barra para o próximo título" width="800" height="1647" loading="lazy"><figcaption class="legenda">Quanto falta para o próximo título.</figcaption></figure>
-      <figure class="tela"><img src="/media/quiz-cultura-geral/menu.webp" alt="Menu do Quiz do Brasil com o botão Jogar" width="800" height="1647" loading="lazy"><figcaption class="legenda">O menu.</figcaption></figure>
-    </div>
-  </section>
-
-  <section class="ficha in">
-    <h2>Antes de saber mais</h2>
-    <dl>
-      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
-      <div><dt>Idade prevista</dt><dd>16 anos ou mais. Não é um jogo infantil. A classificação oficial ainda não foi emitida.</dd></div>
-      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
-      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Quiz%20do%20Brasil">contato@nadaqui.com.br</a></dd></div>
-    </dl>
-  </section>
-
-  <a class="proximo caca" href="/jogos/caca-palavras/"><span class="in"><span>Próximo jogo</span><span class="nome">Caça-palavras</span></span></a>
+    <figure class="tela r49"><img src="/media/quiz-cultura-geral/pergunta.webp" alt="Pergunta do Quiz do Brasil: o tucano Bicudo, a pergunta sobre o autor de Dom Casmurro e quatro alternativas" width="900" height="1853" fetchpriority="high"><figcaption>Captura de uma versão de teste, no emulador. O visual pode mudar.</figcaption></figure>
+  </div>
+</section>
+<section class="bloco in"><h2>Travou? Tem saída.</h2>
+<p>A dica retira duas alternativas erradas. Se preferir, pule a pergunta.</p>
+<div class="alternativas" aria-hidden="true"><span>A</span><span class="fora">B</span><span>C</span><span class="fora">D</span></div>
+<p>Errou? O jogo mostra a resposta certa. Os acertos se acumulam e rendem títulos, de <strong>Filhote Curioso</strong> a <strong>Lenda da Mata</strong>.</p>
+<p class="nota">Temas: Brasil, futebol, geografia, história, ciência e cultura.</p></section>
+<section class="video" id="video"><div class="in"><h2>Veja jogando</h2><p>Do menu às primeiras perguntas. Versão de teste, sem som.</p><figure class="tela r49"><video controls muted playsinline preload="none" width="540" height="1110" poster="/media/quiz-cultura-geral/poster.jpg" aria-label="Vídeo do jogo Quiz do Brasil"><source src="/media/quiz-cultura-geral/video.mp4" type="video/mp4"></video></figure></div></section>
+<section class="passos cartoes in" id="como"><h2>Como jogar em 3 passos</h2><ol><li>Toque em Jogar.</li><li>Escolha uma das quatro respostas.</li><li>Termine as 10 perguntas e veja seus acertos.</li></ol></section>
+<section class="telas in" id="telas"><h2>Acertou, ficou verde</h2><div class="faixa"><figure class="tela r49"><img src="/media/quiz-cultura-geral/acerto.webp" alt="Resposta certa marcada em verde" width="800" height="1647" loading="lazy"><figcaption>O acerto.</figcaption></figure><figure class="tela r49"><img src="/media/quiz-cultura-geral/resultado.webp" alt="Resultado com 9 de 10 acertos e barra para o próximo título" width="800" height="1647" loading="lazy"><figcaption>Quanto falta para o próximo título.</figcaption></figure><figure class="tela r49"><img src="/media/quiz-cultura-geral/menu.webp" alt="Menu do Quiz do Brasil com o botão Jogar" width="800" height="1647" loading="lazy"><figcaption>O menu.</figcaption></figure></div></section>
+<section class="preco in" id="preco"><h2>Quanto custa</h2><div class="caixas"><div class="gratis"><h3>De graça</h3><ul><li>O jogo inteiro</li><li>A primeira dica de cada desafio, sem vídeo</li><li>Outras dicas e pulo, se você quiser ver um vídeo</li></ul><p><strong>Anúncios:</strong> sim, a previsão é que o jogo tenha.</p></div><div class="compra"><h3>Compra</h3><p>Não há nenhuma compra nesta versão.</p></div></div><p class="nota">É o que está previsto para o lançamento e ainda pode mudar.</p></section>
+<section class="ficha in"><h2>Antes de saber mais</h2><dl><div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, não há data e não há demo para baixar.</dd></div><div><dt>Público previsto</dt><dd>16 anos ou mais. Não é um jogo infantil.</dd></div><div><dt>Classificação prevista</dt><dd>Livre. É uma previsão nossa; a oficial ainda não foi emitida.</dd></div><div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Quiz%20do%20Brasil">contato@nadaqui.com.br</a></dd></div></dl></section>
+<a class="proximo caca" href="/jogos/caca-palavras/"><span class="in"><span>Próximo jogo</span><span class="nome">Caça-palavras</span></span></a>
 </main>
 
 <footer class="band">
