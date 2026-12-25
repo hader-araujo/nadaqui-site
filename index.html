@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aplicativos e jogos para celular | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Hader Desenvolvimento de Sistemas: aplicativos e jogos para Android em português. Jogos em preparação.">
+<title>Jogos em português para celular | Hader Desenvolvimento de Sistemas</title>
+<meta name="description" content="Quiz do Brasil, Capivara Runner, Caça-palavras e outros jogos para Android em português, feitos pela Hader. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -19,78 +20,111 @@
 </header>
 
 <main>
-  <section class="band hero">
-    <div class="in">
+  <section class="abre quiz">
+    <div class="texto">
+      <h1>Quiz do Brasil</h1>
+      <p class="promessa">Dez perguntas por vez sobre Brasil, futebol, ciência e mais. Errou? O jogo mostra a resposta certa.</p>
+      <a class="btn" href="/jogos/quiz-cultura-geral/">Conhecer o jogo</a>
+      <p class="status"><strong>Em breve</strong> para Android. A imagem é do jogo em versão de teste.</p>
+    </div>
+    <div class="palco">
+      <figure class="tela"><img src="/media/quiz-cultura-geral/pergunta.webp" alt="Pergunta do Quiz do Brasil: o tucano Bicudo, a pergunta sobre o autor de Dom Casmurro e quatro alternativas" width="900" height="1853" fetchpriority="high"></figure>
+    </div>
+  </section>
+
+  <section class="indice in" id="jogos">
+    <h2>E tem mais na oficina</h2>
+    <p>Jogos em português para Android, feitos pela Hader. Nenhum foi lançado ainda. As imagens são capturas de versões de teste.</p>
+  </section>
+
+  <article class="jogo faixa capi in">
+    <figure class="panorama tela"><a href="/jogos/runner-arcade/" tabindex="-1" aria-hidden="true"><img src="/media/runner-arcade/pantanal.webp" alt="Capivara correndo à beira do rio no Pantanal" width="640" height="350" loading="lazy"></a></figure>
+    <div class="linha">
+      <h3>Capivara Runner</h3>
       <div>
-        <p class="eyebrow">Aplicativos e jogos para Android</p>
-        <h1>Jogos em português para a sua pausa do dia</h1>
-        <p class="lead">A Hader Desenvolvimento de Sistemas está preparando jogos para celular: palavras, lógica, corrida, perguntas e cliques. Ainda sem data de lançamento.</p>
-        <p class="actions"><a class="btn" href="#jogos">Ver os jogos</a> <a class="btn ghost" href="#sobre">Conhecer a empresa</a></p>
+        <p>Pule, agache e atravesse seis biomas do Brasil com uma capivara que não para de correr.</p>
+        <a class="ver" href="/jogos/runner-arcade/">Conhecer Capivara Runner</a>
+        <p class="quando">Corrida de um toque. Em breve.</p>
       </div>
     </div>
-  </section>
+  </article>
 
-  <section class="band alt" id="jogos">
-    <div class="in">
-      <h2>Escolha um jogo para conhecer</h2>
-      <p class="sub">Veja como cada um funciona. As imagens são de versões de teste; onde ainda não há imagem, aparece “em breve”.</p>
-      <ul class="games">
-        <li class=""><a class="card" href="/jogos/caca-palavras/">
-          <span class="media"><img src="/img/caca-palavras.webp" alt="Tela do Caça-palavras: lista de animais e grade de letras" width="960" height="720"></span>
-          <div class="body"><span class="kind">Palavras · Em desenvolvimento</span><h3>Caça-palavras</h3><span class="desc">Escolha um tema e procure as palavras na grade, com letras grandes e dica para quando travar.</span><span class="go">Conhecer o jogo <span aria-hidden="true">→</span></span></div>
-        </a></li>
-        <li class=""><a class="card" href="/jogos/puzzle-logica/">
-          <span class="media"><img src="/img/puzzle-logica.webp" alt="Tela do Puzzle de Lógica: grade 5 por 5 com os números de linhas e colunas" width="960" height="720"></span>
-          <div class="body"><span class="kind">Lógica · Em desenvolvimento</span><h3>Puzzle de Lógica</h3><span class="desc">Use os números de linhas e colunas para descobrir o desenho escondido. Raciocínio no seu ritmo.</span><span class="go">Conhecer o jogo <span aria-hidden="true">→</span></span></div>
-        </a></li>
-        <li class=""><a class="card" href="/jogos/runner-arcade/">
-          <span class="media"><img src="/img/runner-arcade.webp" alt="Tela do jogo da capivara: ela salta à beira de um rio com palmeiras" width="960" height="720"></span>
-          <div class="body"><span class="kind">Corrida · Em desenvolvimento</span><h3>Capivara Corre</h3><span class="desc">Ajude a capivara a correr pelos biomas brasileiros: pule os obstáculos e vá o mais longe que puder.</span><span class="go">Conhecer o jogo <span aria-hidden="true">→</span></span></div>
-        </a></li>
-        <li class="wide"><a class="card" href="/jogos/quiz-cultura-geral/">
-          <span class="media soon"><span class="what">Imagem</span> <strong>em breve</strong></span>
-          <div class="body"><span class="kind">Perguntas e respostas · Em desenvolvimento</span><h3>Quiz Cultura Geral</h3><span class="desc">Teste o que você sabe em rodadas curtas de dez perguntas de cultura geral.</span><span class="go">Conhecer o jogo <span aria-hidden="true">→</span></span></div>
-        </a></li>
-        <li class="wide"><a class="card" href="/jogos/idle-clicker/">
-          <span class="media soon"><span class="what">Imagem</span> <strong>em breve</strong></span>
-          <div class="body"><span class="kind">Cliques e melhorias · Previsto</span><h3>Idle Clicker</h3><span class="desc">Toque, junte moedas e escolha melhorias para ver sua produção crescer.</span><span class="go">Conhecer o jogo <span aria-hidden="true">→</span></span></div>
-        </a></li>
-      </ul>
+  <article class="jogo lado caca in">
+    <div>
+        <h3>Caça-palavras</h3>
+        <p>Escolha um tema e arraste o dedo sobre as letras. Sem cronômetro e sem pressa.</p>
+        <a class="ver" href="/jogos/caca-palavras/">Conhecer Caça-palavras</a>
+        <p class="quando">Palavras. Em breve.</p>
     </div>
-  </section>
+    <a href="/jogos/caca-palavras/" tabindex="-1" aria-hidden="true"><img src="/media/caca-palavras/grade.webp" alt="Grade de letras com palavras de animais marcadas em verde" width="900" height="875" loading="lazy"></a>
+  </article>
 
-  <section class="band" aria-labelledby="previsto">
-    <div class="in">
-      <h2 id="previsto">O que está previsto</h2>
-      <p class="sub">São intenções e podem mudar até o lançamento.</p>
-      <dl class="tiles two">
-        <div><dt>Sem cadastro</dt><dd>Previsto: jogar sem criar conta.</dd></div>
-        <div><dt>Anúncios</dt><dd>Previsto: anúncios discretos, com pagamento único para removê-los e liberar extras.</dd></div>
-      </dl>
+  <article class="jogo avesso logica in">
+    <a href="/jogos/puzzle-logica/" tabindex="-1" aria-hidden="true"><img src="/media/puzzle-logica/grade.webp" alt="Grade de nonograma com as pistas de linhas e colunas" width="900" height="929" loading="lazy"></a>
+    <div>
+        <h3>Puzzle de Lógica</h3>
+        <p>Os números das linhas e colunas dizem o que pintar. Junte as pistas e a figura aparece.</p>
+        <a class="ver" href="/jogos/puzzle-logica/">Conhecer Puzzle de Lógica</a>
+        <p class="quando">Nonograma. Em breve.</p>
     </div>
-  </section>
+  </article>
 
-  <section class="band alt" id="sobre">
+  <article class="jogo chapada cafe">
     <div class="in">
-      <h2>Sobre a empresa</h2>
-      <p class="sub">Somos a Hader Desenvolvimento de Sistemas, uma empresa de tecnologia.</p>
-      <ul class="tiles three">
-        <li><h3>Aplicativos e jogos</h3><p>Para celular, do projeto à publicação e às atualizações.</p></li>
-        <li><h3>Suporte técnico</h3><p>Atendimento para problemas e dúvidas de tecnologia.</p></li>
-        <li><h3>Serviços de TI</h3><p>Outros serviços de tecnologia da informação.</p></li>
-      </ul>
-      <p class="sub">Este site não usa cookies nem ferramentas de rastreamento. Cada aplicativo terá informações claras sobre os dados que utiliza. Leia a <a href="/privacidade.html">política de privacidade</a>.</p>
-    </div>
-  </section>
-
-  <section class="band" id="contato">
-    <div class="in split">
-      <h2>Contato</h2>
       <div>
-        <p>Tem uma ideia, uma dúvida ou um problema com um aplicativo? Conte para a gente. Pedidos sobre seus dados também chegam por este e-mail.</p>
-        <p><a class="mail" href="mailto:contato@nadaqui.com.br">contato@nadaqui.com.br</a></p>
-        <p class="actions"><a class="btn" href="mailto:contato@nadaqui.com.br?subject=Jogos%20da%20Hader">Escrever para a gente</a></p>
+        <h3>Cafeteria de Pedidos</h3>
+        <p>Monte cada café na ordem certa, camada por camada, no seu ritmo.</p>
+        <a class="ver" href="/jogos/cafeteria-pedidos/">Conhecer Cafeteria de Pedidos</a>
+        <p class="quando">Pedidos e memória. Em breve.</p>
       </div>
+      <figure class="tela"><img src="/media/cafeteria-pedidos/montando.webp" alt="Balcão da cafeteria: o Urso Nino, a receita do Especial da casa e o copo sendo montado" width="800" height="1339" loading="lazy"></figure>
+      <figure class="tela"><img src="/media/cafeteria-pedidos/resultado.webp" alt="Fim do dia na cafeteria, com moedas e gorjetas" width="800" height="1339" loading="lazy"></figure>
+    </div>
+  </article>
+
+  <article class="jogo coluna torre in">
+    <figure class="tela"><img src="/media/torre-equilibrio/entardecer.webp" alt="Torre de blocos no céu do entardecer" width="800" height="1647" loading="lazy"></figure>
+    <div>
+        <h3>Torre de Equilíbrio</h3>
+        <p>Empilhe blocos de pesos diferentes sem deixar a torre cair.</p>
+        <a class="ver" href="/jogos/torre-equilibrio/">Conhecer Torre de Equilíbrio</a>
+        <p class="quando">Equilíbrio. Em breve.</p>
+    </div>
+  </article>
+
+  <article class="jogo so-texto pao in">
+    <img src="/media/idle-clicker/icone.webp" alt="" width="512" height="512" loading="lazy">
+    <div>
+        <h3>Pão de Queijo</h3>
+        <p>Toque no pão de queijo, junte moedas e faça a sua fábrica crescer.</p>
+        <a class="ver" href="/jogos/idle-clicker/">Conhecer Pão de Queijo</a>
+        <p class="quando">Idle clicker. Em breve. Ainda sem capturas.</p>
+    </div>
+  </article>
+
+  <section class="fila in" aria-labelledby="fila">
+    <h2 id="fila">Também em preparação, ainda sem imagens</h2>
+    <dl>
+      <div><dt>Tiro Arena: Robôs de Sucata</dt><dd>Desmonte robôs de sucata em ondas e turbine a Rebite com as peças deles.</dd></div>
+      <div><dt>Constelação: Defesa Espacial</dt><dd>Monte torres nas estrelas, ligue constelações e proteja o farol das naves.</dd></div>
+      <div><dt>Cartas da Masmorra</dt><dd>Monte seu baralho e desça os 12 andares.</dd></div>
+      <div><dt>Rasante: Corrida de Rua</dt><dd>Passe raspando no trânsito, faça drift e solte o nitro para vencer.</dd></div>
+    </dl>
+  </section>
+
+  <section class="sobre in" id="sobre">
+    <h2>Quem faz</h2>
+    <div>
+      <p>Somos a Hader Desenvolvimento de Sistemas, uma empresa de tecnologia. Fazemos aplicativos e jogos para celular, do projeto à publicação e às atualizações, além de suporte técnico e outros serviços de TI.</p>
+      <p>Este site não usa cookies nem ferramentas de rastreamento. Cada aplicativo terá informações claras sobre os dados que utiliza. Leia a <a href="/privacidade.html">política de privacidade</a>.</p>
+    </div>
+  </section>
+
+  <section class="sobre in" id="contato">
+    <h2>Contato</h2>
+    <div>
+      <p>Tem uma ideia, uma dúvida ou um problema com um aplicativo? Conte para a gente. Pedidos sobre seus dados também chegam por este e-mail.</p>
+      <p><a class="mail" href="mailto:contato@nadaqui.com.br">contato@nadaqui.com.br</a></p>
     </div>
   </section>
 </main>

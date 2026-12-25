@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Capivara Corre | Hader Desenvolvimento de Sistemas</title>
-<meta name="description" content="Uma capivara corre pelos biomas brasileiros. Pule troncos e pedras e agache para passar do tucano. Em desenvolvimento.">
+<title>Capivara Runner | Hader Desenvolvimento de Sistemas</title>
+<meta name="description" content="Pule, agache e atravesse seis biomas do Brasil com uma capivara que não para de correr. Em breve.">
 <link rel="canonical" href="https://nadaqui.com.br/jogos/runner-arcade/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body class="game-page">
+<body class="capi">
 
 <header class="top">
   <div class="in">
@@ -19,80 +20,58 @@
 </header>
 
 <main>
-  <section class="band intro">
-    <div class="in cols game">
-      <div class="soon square"><span class="what">Imagem do jogo</span> <strong>em breve</strong></div>
-      <div>
-        <p class="crumb"><a href="/#jogos">Jogos</a> / Corrida</p>
-        <h1>Capivara Corre</h1>
-        <p class="lead">Ajude a capivara a correr pelos biomas brasileiros: pule os obstáculos e vá o mais longe que puder.</p>
-        <p class="status">Em desenvolvimento, sem data de lançamento.</p>
-        <p class="actions"><button class="btn" type="button" disabled>Demo: em breve</button> <button class="btn" type="button" disabled>Versão registrada: em breve</button></p>
-        <p class="more"><a href="#como">Ver como se joga</a></p>
-      </div>
+  <section class="abre larga">
+    <div class="texto">
+      <h1>Capivara Runner</h1>
+      <p class="promessa">Pule, agache e atravesse seis biomas do Brasil com uma capivara que não para de correr.</p>
+      <a class="btn" href="#video">Ver o jogo em movimento</a>
+      <p class="status"><strong>Em breve.</strong> Ainda não dá para baixar e não há data. Público previsto: 16 anos ou mais.</p>
+    </div>
+    <div class="palco">
+      <figure class="tela"><img src="/media/runner-arcade/amazonia.webp" alt="Capivara correndo na Amazônia, com a onça atrás e o tucano à frente" width="640" height="350" fetchpriority="high"></figure>
+      <p class="legenda">Recorte da corrida, em versão de teste com jogo automático. O visual pode mudar.</p>
     </div>
   </section>
 
-  <section class="band" id="como">
-    <div class="in split">
-      <h2>Como jogar</h2>
-      <div>
-        <p>Funcionamento planejado:</p>
-        <ol>
-          <li>Toque para pular e segure para pular mais alto</li>
-          <li>Arraste para baixo para agachar</li>
-          <li>Junte frutas e veja até onde consegue ir</li>
-        </ol>
-      </div>
-    </div>
+  <section class="passos in" id="como">
+    <h2>Como jogar</h2>
+    <ol>
+      <li>Toque para pular. Segure para pular mais alto.</li>
+      <li>Arraste para baixo para agachar e passar por baixo do tucano.</li>
+      <li>Pegue caju e pitanga e vá o mais longe que conseguir.</li>
+    </ol>
   </section>
 
-  <section class="band alt" id="prints">
+  <section class="video deitado" id="video">
     <div class="in">
-      <h2>Prints</h2>
-      <div class="prints">
-        <figure><img src="/img/runner-arcade.webp" alt="Tela do jogo da capivara: ela salta à beira de um rio com palmeiras" width="960" height="720"><figcaption>Captura de uma versão de teste. O visual pode mudar.</figcaption></figure>
-        <div class="soon shot"><span class="what">Mais prints</span> <strong>em breve</strong></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="video">
-    <div class="in split">
-      <h2>Vídeo</h2>
-      <div class="soon video"><span class="what">Vídeo curto</span> <strong>em breve</strong></div>
-    </div>
-  </section>
-
-  <section class="band alt" id="versoes">
-    <div class="in split">
-      <h2>Versões</h2>
-      <dl class="facts">
-        <div><dt>Demo</dt><dd>Download ainda não disponível.</dd></div>
-        <div><dt>Versão registrada</dt><dd>Prevista para a Google Play, sem data. O link vai aparecer nesta página.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="in split">
-      <h2>O que está previsto</h2>
-      <dl class="facts">
-        <div><dt>Cadastro</dt><dd>Previsto: jogar sem criar conta.</dd></div>
-        <div><dt>Anúncios</dt><dd>Previsto: anúncios discretos, com pagamento único para removê-los e liberar extras.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="band" id="avisar">
-    <div class="in split">
-      <h2>Contato</h2>
       <div>
-        <p>Dúvidas e sugestões sobre o jogo:</p>
-        <p><a class="mail" href="mailto:contato@nadaqui.com.br">contato@nadaqui.com.br</a></p>
+        <h2>O jogo em movimento</h2>
+        <p class="legenda">Trechos de três paradas. Gravado com jogo automático, recortado na área da corrida. Versão de teste, sem som.</p>
       </div>
+      <figure class="tela"><video controls muted playsinline preload="none" width="640" height="420" poster="/media/runner-arcade/poster.jpg" aria-label="Vídeo do jogo Capivara Runner"><source src="/media/runner-arcade/video.mp4" type="video/mp4"></video></figure>
     </div>
   </section>
+
+  <section class="telas in deitado">
+    <h2>Pelo caminho</h2>
+    <div class="grade">
+      <figure class="tela"><img src="/media/runner-arcade/pantanal.webp" alt="Capivara correndo no Pantanal, diante de uma pedra" width="640" height="350" loading="lazy"><figcaption class="legenda">Pantanal.</figcaption></figure>
+      <figure class="tela"><img src="/media/runner-arcade/cerrado.webp" alt="Capivara correndo no Cerrado ao entardecer" width="640" height="350" loading="lazy"><figcaption class="legenda">Cerrado.</figcaption></figure>
+      <figure class="tela"><img src="/media/runner-arcade/tela.webp" alt="Tela inteira do jogo na Amazônia, com pontos, vidas e um caju no alto" width="720" height="1258" loading="lazy"><figcaption class="legenda">A tela do aparelho na Amazônia, com o caju no alto.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="ficha in">
+    <h2>Antes de saber mais</h2>
+    <dl>
+      <div><dt>Situação</dt><dd>Em breve. Não está na Google Play nem em outra loja, e não há demo para baixar.</dd></div>
+      <div><dt>Idade prevista</dt><dd>16 anos ou mais. Não é um jogo infantil. A classificação esperada é Livre, mas a oficial ainda não foi emitida.</dd></div>
+      <div><dt>Anúncios</dt><dd>A previsão é que o jogo tenha anúncios.</dd></div>
+      <div><dt>Dúvidas e sugestões</dt><dd><a href="mailto:contato@nadaqui.com.br?subject=Capivara%20Runner">contato@nadaqui.com.br</a></dd></div>
+    </dl>
+  </section>
+
+  <a class="proximo caca" href="/jogos/caca-palavras/"><span class="in"><span>Próximo jogo</span><span class="nome">Caça-palavras</span></span></a>
 </main>
 
 <footer class="band">
