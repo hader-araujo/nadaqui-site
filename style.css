@@ -243,3 +243,6 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .status.st-nao{background:#e5e7eb;color:#374151}
 .status.st-ok{background:#dcfce7;color:#14532d}
 
+
+.acao{margin:16px 0}
+.acao .btn{display:inline-block;max-width:100%;box-sizing:border-box;text-align:center;white-space:normal}
