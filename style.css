@@ -254,4 +254,5 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .resumo .pronto{border-color:#15803d;background:#dcfce7}
 .resumo .teste{border-color:#1e3a8a;background:#dbeafe}
 .resumo .corr{border-color:#b45309;background:#fef3c7}
+.pct{font-weight:700;white-space:nowrap}
 .resumo .nao{border-color:#6b7280;background:#e5e7eb}
