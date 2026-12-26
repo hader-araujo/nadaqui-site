@@ -236,3 +236,8 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 }
 
 .status{display:inline-block;font-style:normal;font-size:.85em;padding:2px 8px;border-radius:999px;background:#eef1f5;color:#333;margin-top:4px;max-width:100%}
+
+.status.st-teste{background:#dbeafe;color:#1e3a8a}
+.status.st-corr{background:#fef3c7;color:#78350f}
+.status.st-falta{background:#ffedd5;color:#9a3412}
+.status.st-nao{background:#e5e7eb;color:#374151}
