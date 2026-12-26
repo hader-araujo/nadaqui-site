@@ -69,6 +69,7 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .vitrine { padding-block: 1.5rem 2.5rem; }
 .vitrine h1 { font-size: 2.6rem; }
 .vitrine > p { margin: .5rem 0 1.25rem; color: var(--cinza); }
+.vitrine h2 { margin: 2.25rem 0 .9rem; }
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; }
 .cards li { display: grid; }
 .card { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: .75rem; align-items: center; padding: .6rem; border: 2px solid var(--fio); border-radius: 16px; text-decoration: none; background: #fff; }
