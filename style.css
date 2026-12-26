@@ -246,3 +246,12 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 
 .acao{margin:16px 20px}
 .acao .btn{display:inline-block;max-width:100%;box-sizing:border-box;text-align:center;white-space:normal}
+
+.resumo{display:grid;gap:12px;margin:16px 0 24px}
+.resumo .bloco{border-radius:12px;padding:12px 14px;background:#fff;border:2px solid}
+.resumo h3{margin:0 0 6px;font-size:1.05rem}
+.resumo ul{margin:0;padding-left:18px}
+.resumo .pronto{border-color:#15803d;background:#dcfce7}
+.resumo .teste{border-color:#1e3a8a;background:#dbeafe}
+.resumo .corr{border-color:#b45309;background:#fef3c7}
+.resumo .nao{border-color:#6b7280;background:#e5e7eb}
