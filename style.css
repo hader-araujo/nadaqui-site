@@ -234,3 +234,5 @@ footer .in { padding-block: 1.75rem 2.25rem; }
   .abre .tela.deitada { --max: 800px; }
   .passos, .bloco, .telas, .preco, .ficha { padding-block: 4rem; }
 }
+
+.status{display:inline-block;font-style:normal;font-size:.85em;padding:2px 8px;border-radius:999px;background:#eef1f5;color:#333;margin-top:4px;max-width:100%}
