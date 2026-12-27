@@ -257,3 +257,7 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .resumo .corr{border-color:#b45309;background:#fef3c7}
 .pct{font-weight:700;white-space:nowrap}
 .resumo .nao{border-color:#6b7280;background:#e5e7eb}
+
+.lista-simples{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.9rem;list-style:none;padding:0;margin:0 0 1.2rem}
+.lista-simples li{border:2px solid #1a1a1a;border-radius:12px;padding:.9rem 1rem;background:#fff}
+.lista-simples .linha{display:block;margin-top:.2rem}
