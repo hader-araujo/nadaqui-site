@@ -1,0 +1,35 @@
+{
+    "name": "Caça-palavras",
+    "short_name": "Caça-palavras",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FBF6EC",
+    "theme_color": "#1E5A57",
+    "description": "Encontre as palavras escondidas na grade. Grátis, offline e sem cadastro.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
