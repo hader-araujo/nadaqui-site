@@ -75110,7 +75110,7 @@ l=q.r
 k=A.aie(l?B.EF:B.EB,p,p,p)
 i.push(A.a7w(B.hO,A.d([A.aom(k,B.UC,A.er(l?"Fundo parado":"Fundo em movimento",p,p,p),new A.acb(q),n),A.aom(B.EK,B.UJ,B.Tt,new A.acc(q,a),A.aja(p,p,p,p,p,p,p,p,p,B.j,p,p,p,p,p,p,p,p,p,p))],h),p,4))
 n=o.ok.Q
-i.push(A.er("Gr\xe1tis, sem internet e sem cadastro",p,n==null?p:n.ip(B.j),p))
+i.push(A.er("Gr\xe1tis e sem cadastro",p,n==null?p:n.ip(B.j),p))
 n=q.x
 if(n)n=B.mN
 else{q.a.toString
