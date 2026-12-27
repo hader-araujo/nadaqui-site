@@ -1,6 +1,6 @@
 {
-    "name": "runner_arcade",
-    "short_name": "runner_arcade",
+    "name": "Capivara Runner",
+    "short_name": "Capivara Runner",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
