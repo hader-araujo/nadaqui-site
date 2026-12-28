@@ -76232,7 +76232,7 @@ a1=e.as
 if(a1!=null&&c.e===B.aC)a0.push(A.GL(d,new A.dF(!0,new A.Lm(a1,new A.b9(e.at,t.f3)),d),d,d,0,0,170,d))
 if(c.e===B.dY)a0.push(B.FC)
 if(e.ay)a0.push(B.FB)
-if(!b)a0.push(A.GL(12,A.nk(!0,A.a8j(B.hW,A.d([A.ajl(A.bE(e.w?"Parar autom\xe1tico":"Jogar sozinho",d,d,d),new A.abE(e)),A.ajl(B.UH,new A.abF(e)),A.ajl(B.UB,new A.abG(e))],a2),d,8),B.aB,!0),d,d,8,8,d,d))
+if(!b)a0.push(A.GL(12,A.nk(!0,A.a8j(B.hW,A.d([A.ajl(A.bE(e.w?"Parar autom\xe1tico":"Jogar sozinho",d,d,d),new A.abE(e)),A.ajl(B.UH,new A.abF(e)),A.ajl(B.UA,new A.abG(e))],a2),d,8),B.aB,!0),d,d,8,8,d,d))
 if(b&&e.Q){a1=c.gxN()
 a2=e.y
 a3=c.y
@@ -76253,7 +76253,7 @@ h=e.gpc()
 g=e.gA6().a>=3?new A.abH(e):d
 f=e.gpc()
 if(e.gpc())e.a.toString
-a0.push(new A.Og(a1,a2,new A.NO(r,a3,s),q,p,o,n,m,l,k,j,i,h,g,!c,e.gZV(),e.ga6f(),new A.abI(e,a4),B.eH,f,e.ax,d))}if(e.ax)a0.push(B.zB)
+a0.push(new A.Og(a1,a2,new A.NO(r,a3,s),q,p,o,n,m,l,k,j,i,h,g,!c,e.gZV(),e.ga6f(),new A.abI(e,a4),B.eH,f,e.ax,d))}if(e.ax)a0.push(B.zC)
 return new A.pQ(A.a3t(d,B.k,A.p9(!0,d,e.Zl(a4,A.a67(B.eT,a0,B.Pv)),d,d,d,d,!0,d,d,d,e.ga4l(),d,d)),!a,d,t.G_)}}
 A.abB.prototype={
 $0(){return this.a.ay=!0},
@@ -76360,9 +76360,9 @@ A.ab5.prototype={
 $3(a,b,c){return A.aoN(c,b)},
 $S:484}
 A.P0.prototype={
-N(a){return B.zC}}
+N(a){return B.zB}}
 A.Og.prototype={
-N(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=t.F,f=A.d([B.UD,B.dj,A.bE("Pontos: "+i.c,h,B.TI,h),A.bE("Recorde: "+i.d,h,B.QW,h)],g)
+N(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=t.F,f=A.d([B.UC,B.dj,A.bE("Pontos: "+i.c,h,B.TI,h),A.bE("Recorde: "+i.d,h,B.QW,h)],g)
 if(i.at)f.push(B.UI)
 f.push(B.yw)
 s=i.e
@@ -76395,7 +76395,7 @@ r=A.bE(i.ax?"Continuar com an\xfancio":"Continuar",h,h,h)
 f.push(new A.wj(!0,s,h,h,h,h,h,h,!1,h,h,!0,h,new A.MI(r,B.FA,h,h,h),B.VY))}f.push(B.dj)
 s=i.dy
 r=s?h:i.cx
-f.push(A.anJ(B.UF,B.VW,r,A.anL(h,h,B.P4,h,h)))
+f.push(A.anJ(B.UE,B.VW,r,A.anL(h,h,B.P4,h,h)))
 r=i.ay
 if(r!=null)B.c.J(f,A.d([B.dj,A.aoP(B.UM,B.VP,s?h:r),B.Ux],g))
 f.push(B.dl)
@@ -76424,12 +76424,14 @@ q=r?4:10
 p=B.j.a4(0.2)
 o=A.oy(12)
 n=A.oy(12)
-m=t.F
-l=A.d([A.bE("Conquistas "+f+" de 11  \xb7  "+g.a+" corridas",h,B.QG,h)],m)
-k=i.r
-if(k>0){j=i.w
+m=g.a
+l=m===1?"corrida":"corridas"
+k=t.F
+l=A.d([A.bE("Conquistas "+f+" de 11  \xb7  "+m+" "+l,h,B.QG,h)],k)
+m=i.r
+if(m>0){j=i.w
 j=j>1?""+j+" dias seguidos":"jogue amanh\xe3 para somar dias"
-B.c.J(l,A.d([B.Pe,A.bE("Hoje: "+i.f+" de "+k+" miss\xf5es \xb7 "+j,B.VK,B.QZ,h)],m))}if(s!=null&&!r)B.c.J(l,A.d([B.dk,A.bE("Pr\xf3xima: "+s.b+" ("+A.n(s.e.$1(g))+"/"+s.d+")",B.VM,B.Sq,h),B.dk,A.Yl(B.mN,B.j,6,s.PS(g))],m))
+B.c.J(l,A.d([B.Pe,A.bE("Hoje: "+i.f+" de "+m+" miss\xf5es \xb7 "+j,B.VK,B.QZ,h)],k))}if(s!=null&&!r)B.c.J(l,A.d([B.dk,A.bE("Pr\xf3xima: "+s.b+" ("+A.n(s.e.$1(g))+"/"+s.d+")",B.VM,B.Sq,h),B.dk,A.Yl(B.mN,B.j,6,s.PS(g))],k))
 return new A.cU(new A.aJ(24,q,24,0),A.lX(new A.eH(B.Ac,A.vM(!1,B.P,!0,o,A.ajE(!1,n,!0,new A.eH(B.Ab,new A.cU(B.EJ,A.tS(l,B.az,B.aG,B.c2),h),h),h,!0,h,h,h,h,B.VD,h,h,h,h,i.e,h,h,h,h),B.Q,p,0,h,h,h,h,h,B.cw),h),h,h),h)}}
 A.a9L.prototype={
 $1(a){return a.e.$1(this.a.c)>=a.d},
@@ -76504,7 +76506,7 @@ l=q.a.y
 n=q.r||A.bC(a,B.zm,n).w.ax
 i.push(A.anI(A.lX(new A.CF(1.7777777777777777,A.Dw(A.oX(p,p,B.VS,new A.v1(n,!1,p,q.d,k,l,p)),B.au,p),p),p,p)))
 i.push(B.dl)
-i.push(A.anJ(B.UC,B.VT,q.ga5C(),A.anL(B.bV,B.j,B.P5,p,B.R3)))
+i.push(A.anJ(B.UB,B.VT,q.ga5C(),A.anL(B.bV,B.j,B.P5,p,B.R3)))
 l=A.aky(p,p,p,p,p,p,p,p,p,B.j,p,p,p,p,p,p,p,p,p,p)
 i.push(A.apM(A.bE(q.at?"Demo: sem an\xfancios ligado":"Demo: testar sem an\xfancios",p,p,p),B.VJ,new A.ad5(q),l))
 n=A.aky(p,p,p,p,p,p,p,p,p,B.j,p,p,p,p,p,p,p,p,p,p)
@@ -76600,7 +76602,7 @@ bM(){this.dg()
 this.cO()
 this.it()}}
 A.pV.prototype={
-N(a){return A.a3t(A.amK(B.UG),null,A.aos(A.d([B.UL,B.yw,A.aoP(B.UA,null,new A.a1T())],t.F),B.EO))}}
+N(a){return A.a3t(A.amK(B.UG),null,A.aos(A.d([B.UL,B.yw,A.aoP(B.Uz,null,new A.a1T())],t.F),B.EO))}}
 A.a1T.prototype={
 $0(){var s=0,r=A.B(t.H),q=1,p=[],o,n
 var $async$$0=A.C(function(a,b){if(a===1){p.push(b)
@@ -79051,10 +79053,6 @@ B.ig=new A.op(1,"requestedFocus")
 B.zz=new A.op(2,"receivedDomFocus")
 B.zA=new A.op(3,"receivedDomBlur")
 B.Xv=new A.RH(0,"unknown")
-B.zG=new A.db(0,-0.85)
-B.XT=new A.a8C(0,"material")
-B.BD=new A.tF(null,null,null,null,null,null,null)
-B.zB=new A.eF(B.zG,null,null,B.BD,null)
 B.zF=new A.db(0,0.4)
 B.f=new A.DE(0,"sRGB")
 B.j=new A.j(1,1,1,1,B.f)
@@ -79065,8 +79063,12 @@ B.Ob=new A.hr(B.k,B.l,6)
 B.Hl=s([B.Ob],t.kO)
 B.SX=new A.i(!0,B.j,null,null,null,null,20,B.bl,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.Hl,null,null,null)
 B.bh=new A.jv(2,"center")
-B.Uy=new A.cM("Toque para pular\nArraste para baixo para agachar",null,B.SX,B.bh,null)
-B.zC=new A.eF(B.zF,null,null,B.Uy,null)
+B.UF=new A.cM("Toque ou espa\xe7o para pular\nArraste para baixo ou seta para baixo para agachar",null,B.SX,B.bh,null)
+B.zB=new A.eF(B.zF,null,null,B.UF,null)
+B.zG=new A.db(0,-0.85)
+B.XT=new A.a8C(0,"material")
+B.BD=new A.tF(null,null,null,null,null,null,null)
+B.zC=new A.eF(B.zG,null,null,B.BD,null)
 B.zD=new A.ek(0,1)
 B.zE=new A.ek(0,-1)
 B.lo=new A.ek(1,0)
@@ -79935,8 +79937,8 @@ B.bY=new A.eM(800)
 B.Oa=new A.hr(B.k,B.l,8)
 B.HF=s([B.Oa],t.kO)
 B.Q4=new A.i(!0,B.j,null,null,null,null,26,B.bY,null,null,null,null,null,null,null,null,null,null,null,null,null,null,B.HF,null,null,null)
-B.Uz=new A.cM("Toque para continuar",null,B.Q4,null,null)
-B.Bz=new A.oI(B.Y,null,null,B.Uz,null)
+B.Uy=new A.cM("Toque para continuar",null,B.Q4,null,null)
+B.Bz=new A.oI(B.Y,null,null,B.Uy,null)
 B.FB=new A.dF(!0,B.Bz,null)
 B.Xr=new A.P0(null)
 B.FC=new A.dF(!0,B.Xr,null)
@@ -81548,9 +81550,9 @@ B.Pm=new A.ir(3,"hide")
 B.XP=new A.ir(4,"remove")
 B.Pn=new A.ir(5,"timeout")
 B.Po=new A.qp(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.UE=new A.cM("An\xfancio indispon\xedvel agora. Tente de novo em instantes.",null,null,null,null)
+B.UD=new A.cM("An\xfancio indispon\xedvel agora. Tente de novo em instantes.",null,null,null,null)
 B.Et=new A.aD(4e6)
-B.Pp=new A.ny(B.UE,null,null,null,null,null,null,null,null,null,null,null,null,B.Et,!1,null,null,null,B.au,null)
+B.Pp=new A.ny(B.UD,null,null,null,null,null,null,null,null,null,null,null,null,B.Et,!1,null,null,null,B.au,null)
 B.kW=new A.xL(0,"permissive")
 B.Pq=new A.xL(1,"normal")
 B.Pr=new A.xL(2,"forced")
@@ -81919,12 +81921,12 @@ B.S5=new A.i(!1,null,null,null,null,null,11,B.a5,null,0.5,null,B.v,1.45,B.A,null
 B.Uv=new A.d2(B.Ti,B.Rv,B.Ue,B.ST,B.T7,B.Ru,B.Qw,B.QI,B.QJ,B.RU,B.Qk,B.RZ,B.RF,B.S3,B.S5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Uw=new A.cM("Privacidade",null,null,null,null)
 B.Ux=new A.cM("A corrida fica mais lenta. Os pontos contam normalmente.",null,B.yU,B.bh,null)
-B.UA=new A.cM("Abrir no site",null,null,null,null)
-B.UB=new A.cM("Encerrar",null,null,null,null)
-B.UC=new A.cM("JOGAR",null,null,null,null)
+B.Uz=new A.cM("Abrir no site",null,null,null,null)
+B.UA=new A.cM("Encerrar",null,null,null,null)
+B.UB=new A.cM("JOGAR",null,null,null,null)
 B.Tz=new A.i(!0,B.j,null,null,null,null,28,B.cl,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.UD=new A.cM("FIM DE CORRIDA",null,B.Tz,null,null)
-B.UF=new A.cM("Jogar de novo",null,null,null,null)
+B.UC=new A.cM("FIM DE CORRIDA",null,B.Tz,null,null)
+B.UE=new A.cM("Jogar de novo",null,null,null,null)
 B.UG=new A.cM("Pol\xedtica de privacidade",null,null,null,null)
 B.UH=new A.cM("Pular parada",null,null,null,null)
 B.UI=new A.cM("Corrida com ajuda",null,B.yR,null,null)
