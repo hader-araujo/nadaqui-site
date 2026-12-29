@@ -261,3 +261,11 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .lista-simples{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.9rem;list-style:none;padding:0;margin:0 0 1.2rem}
 .lista-simples li{border:2px solid #1a1a1a;border-radius:12px;padding:.9rem 1rem;background:#fff}
 .lista-simples .linha{display:block;margin-top:.2rem}
+
+/* Bloco de download do APK (Android) nas páginas de jogo */
+.baixar-apk{margin:0;padding:2.2rem 0;background:#f4efe0;border-top:3px solid var(--tinta);border-bottom:3px solid var(--tinta)}
+.baixar-apk .in{display:flex;flex-wrap:wrap;gap:1rem 1.6rem;align-items:center;justify-content:space-between}
+.baixar-apk h2{margin:0 0 .3rem;font-size:1.35rem}
+.baixar-apk p{margin:0;max-width:40rem}
+.btn-apk{display:inline-block;background:#ffd23f;color:#141414;border:3px solid #141414;padding:.9rem 1.5rem;font-weight:800;font-size:1.1rem;text-decoration:none;box-shadow:5px 5px 0 #141414}
+.btn-apk:hover{background:#141414;color:#ffd23f;box-shadow:none}
