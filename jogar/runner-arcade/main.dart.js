@@ -23166,7 +23166,7 @@ return A.fT(r,0,A.oh(5,"count",s),A.Y(r).c).dm(0)},
 ahl:function ahl(){},
 a5I:function a5I(){},
 a5J:function a5J(){},
-aGg(a){var s=A.awQ("2027-01-02T23:59:00-03:00")
+aGg(a){var s=A.awQ("2027-01-31T23:59:00-03:00")
 return s==null||!a.DK(s)},
 aG5(a){if(a.e!==B.aC)return
 a.y=(B.d.b_(a.y,12e3)+1)*12e3
@@ -76055,7 +76055,7 @@ Za(a){return this.lq(a,0,8)},
 Zb(a,b){return this.lq(a,0,b)},
 a0n(a){var s,r,q=this,p="pegar.ogg"
 switch(a.a){case 0:s=q.a.z
-s.dI(s.b,"pulo.mp3")
+s.dI(s.b,"pulo.ogg")
 q.Za(B.iL)
 break
 case 1:s=q.a.z
