@@ -61,8 +61,8 @@ footer { border-top: 2px solid var(--fio); font-size: .9rem; }
 footer .in { padding-block: 1.75rem 2.25rem; }
 
 /* Mobile first: as regras valem a partir de 360 px; telas maiores entram só por min-width. */
-.btn { display: inline-block; background: var(--tinta); color: var(--papel); padding: .95rem 1.6rem; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
-.btn:hover { background: var(--cor); }
+.btn { display: inline-block; background: #ffd23f; color: #141414; border: 3px solid #141414; padding: .9rem 1.5rem; font-weight: 800; font-size: 1.1rem; text-decoration: none; box-shadow: 5px 5px 0 #141414; }
+.btn:hover { background: #141414; color: #ffd23f; box-shadow: none; }
 .nota { font-size: .9rem; color: var(--cinza); }
 
 /* ---- home: um card por jogo ---- */
@@ -123,7 +123,6 @@ footer .in { padding-block: 1.75rem 2.25rem; }
 .abre.escuro { --chapa: #17172b; background: var(--chapa); color: #fff; }
 .cartas .abre { background: #2a1638; }
 .rasante .abre { background: #1f2130; }
-.abre.escuro .btn { background: #ffd23f; color: #141414; }
 .abre.faixa .tela { order: -1; }
 
 /* ---- como jogar ---- */
